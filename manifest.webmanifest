@@ -1,0 +1,15 @@
+{
+ "name": "Hoofguard",
+ "short_name": "Hoofguard",
+ "start_url": "./",
+ "display": "fullscreen",
+ "background_color": "#1f4a40",
+ "theme_color": "#1f4a40",
+ "icons": [
+  {
+   "src": "symbol.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
